@@ -1,6 +1,8 @@
-# Disease Gene Predict
+# DGP Benchmark And Model
 
 AAAI-oriented project for robust disease-gene prediction.
+
+在 DGP 问题中建立新的 benchmark 标准，完成当前方法的性能测试，并找出真正有效的特征和模型。
 
 ## Current Artifacts
 
