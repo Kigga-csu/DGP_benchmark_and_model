@@ -1,0 +1,16 @@
+model	split	hr_at_1	hr_at_10	map_at_10	mrr	auprc	auroc	train_time_sec	peak_memory_mb	notes
+tipu_dgp_v0_degree_only	temporal_sample_new_vs_other					0.135511	0.371884			100k sampled future associations; P@100=0.000, P@1000=0.019.
+tipu_dgp_v0_1_hpo	temporal_sample_new_vs_other					0.137377	0.386150			100k sampled future associations; HPO features improve P@100=0.080 and P@1000=0.075.
+tipu_dgp_v0_2_hpo_go	temporal_sample_new_vs_other					0.132034	0.382279			GO profile ablation; P@100=0.000, P@1000=0.034, worse than HPO-only.
+tipu_dgp_v0_1_hpo_50k	temporal_sample_new_vs_other					0.135218	0.384216			HPO-only with 50k train positives; P@100=0.040, P@1000=0.070.
+tipu_dgp_v0_1_hpo_u5	temporal_sample_new_vs_other					0.137595	0.386592			Current best sample setting; HPO-only with unlabeled-per-positive=5, P@100=0.090, P@1000=0.077.
+migcn_adapted_3epoch	temporal_sample_new_vs_other					0.172407	0.509405			Adapted MiGCN on same Open Targets temporal sample; P@100=0.010, P@1000=0.120. Current target to beat on AUROC/AUPRC/P@1000.
+tipu_svd4_baseline	temporal_sample_new_vs_other					0.177817	0.479759			Train-only disease-gene matrix SVD baseline; P@100=0.070, P@1000=0.103. Improves P@1000 vs TIPU HPO/u5 and beats MiGCN AUPRC.
+tipu_svd8_baseline	temporal_sample_new_vs_other					0.180797	0.492394			Best AUPRC so far; train-only disease-gene matrix SVD baseline, P@100=0.040, P@1000=0.089.
+tipu_dgp_v0_3_hpo_graph_u5	temporal_sample_new_vs_other					0.137543	0.387641			HPO/u5 plus hand-built graph projection features; P@100=0.080, P@1000=0.070.
+tipu_dgp_v0_4_hpo_svd32_u5	temporal_sample_new_vs_other					0.147246	0.445586			HPO/u5 plus SVD feature inside XGBoost; P@100=0.060, P@1000=0.052.
+tipu_dgp_v0_degree_only	temporal_new_vs_unseen_20k_u5					0.359349	0.717136			Corrected candidate pool excludes all 25.09 known edges; P@10=0.900, P@100=0.720, P@1000=0.641.
+tipu_dgp_v0_1_hpo_u5	temporal_new_vs_unseen_20k_u5					0.379827	0.737688			Corrected candidate pool; current best lightweight TIPU result, P@10=1.000, P@100=0.850, P@1000=0.671.
+migcn_adapted_3epoch	temporal_new_vs_unseen_20k_u5					0.161949	0.488461			Corrected MiGCN 3-epoch CPU baseline on same 120k candidates; P@10=0.300, P@100=0.180, P@1000=0.155.
+popularity_gene_degree	temporal_new_vs_unseen_20k_u5	0.548411	0.998522	0.647819	0.720920	0.441399	0.822339			Gene-degree popularity baseline; disease_mean_AUROC=0.836473, global P@1000=0.653.
+migcn_adapted_100epoch	temporal_new_vs_unseen_20k_u5	0.323725	0.976842	0.470876	0.540659	0.222904	0.638795			Corrected MiGCN 100-epoch CPU baseline; global P@1000=0.073, disease_mean_AUROC=0.652169.

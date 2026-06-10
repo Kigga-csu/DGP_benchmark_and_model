@@ -1,0 +1,8 @@
+method_id	name	repo_url	local_path	priority	status	notes
+migcn	MiGCN	https://github.com/biomed-AI/MiGCN.git	external/methods/MiGCN	high	planned	Recent DGP self-supervised GCN baseline; public code reported.
+fusiongda	FusionGDA	https://github.com/ZhaohanM/FusionGDA.git	external/methods/FusionGDA	high	planned	Recent multimodal GDA baseline; may be heavier due PLM/ESM features.
+indigena	INDIGENA	https://github.com/bio-ontology-research-group/indigena.git	external/methods/indigena	high	planned	Inductive phenotype-to-gene comparator for cold disease setting.
+dgp_pgtn	DGP-PGTN	https://github.com/catly/DGP-PGTN.git	external/methods/DGP-PGTN	medium	planned	Interpretable graph-transformer DGP baseline.
+dgp_amio	DGP-AMIO	https://github.com/yangkaiyuan1027/DGP-AMIO.git	external/methods/DGP-AMIO	medium	planned	Multi-source omics/GAT disease gene prioritization baseline.
+biomed_lp_hgnn	Biomedical HGNN LP	https://github.com/Zaiwen/Link_Prediction_in_Biomedical_Network.git	external/methods/Link_Prediction_in_Biomedical_Network	medium	planned	Generic biomedical link-prediction HGNN framework.
+kdgene	KDGene	https://github.com/2020MEAI/KDGene.git	external/methods/KDGene	high	unverified	Repo URL from paper/GitHub search; verify availability before relying on it.

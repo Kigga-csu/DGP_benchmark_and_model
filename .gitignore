@@ -1,0 +1,16 @@
+# Local data and generated benchmark artifacts
+data/
+results/predictions/
+
+# Downloaded third-party method repositories are reproducible from metadata/scripts.
+external/methods/
+
+# Python caches and local tool state
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/

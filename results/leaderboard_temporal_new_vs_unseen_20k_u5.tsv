@@ -1,0 +1,5 @@
+method	global_auroc_new_vs_unseen	global_auprc_new_vs_unseen	global_precision_new_at_1000	disease_mean_auroc	disease_mrr	disease_hr_at_1	disease_hr_at_10	disease_map	notes
+popularity_gene_degree	0.822339	0.441399	0.653	0.836473	0.720920	0.548411	0.998522	0.647819	Gene-degree popularity from Open Targets 25.09 train edges; strongest current baseline by global and disease-level AUROC.
+tipu_dgp_v0_1_hpo_u5	0.737688	0.379827	0.671	0.759332	0.689924	0.513673	0.997290	0.591551	Lightweight TIPU-DGP with HPO features; beats popularity on global P@1000 but not AUROC/MRR/MAP.
+migcn_adapted_3epoch	0.488461	0.161949	0.155	0.487460	0.379397	0.163833	0.946785	0.326845	CPU adapted MiGCN smoke baseline; weak under corrected candidates.
+migcn_adapted_100epoch	0.638795	0.222904	0.073	0.652169	0.540659	0.323725	0.976842	0.470876	CPU adapted MiGCN with 100 epochs; improves over 3 epochs but remains below popularity and TIPU-HPO.

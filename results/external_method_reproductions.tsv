@@ -1,0 +1,3 @@
+method_id	run_id	date	dataset	setting	epochs	auroc	precision_at_1	precision_at_5	precision_at_10	recall_at_1	recall_at_5	recall_at_10	notes
+migcn	migcn_omim_cross1_cpu_smoke_5epoch	2026-06-09	MiGCN native OMIM/bigraph/cross1	CPU smoke reproduction	5	0.76288	0.02904	0.01674	0.01204	0.02662	0.07750	0.11095	Native MiGCN dataset, not yet adapted to Open Targets temporal benchmark.
+migcn	migcn_adapted_open_targets_sample_3epoch	2026-06-09	Open Targets 25.09 -> 26.03 temporal sample	Adapted benchmark reproduction	3	0.509405				0.00000	0.01000	0.12000	Uses unified evaluator; recall columns store P@10/P@100/P@1000 for this temporal new-edge setup.
